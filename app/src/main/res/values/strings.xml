@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">SpotlightCompose</string>
+    <string name="curve_text">Step-a-thon</string>
+    <string name="next">Next</string>
+    <string name="go">Let\'s Go</string>
+    <string name="back_button">Back Button</string>
+    <string name="screen_image">Screen image</string>
+</resources>
